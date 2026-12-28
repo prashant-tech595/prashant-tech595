@@ -4,10 +4,10 @@
 
 ## Contact Information
 
-- **Email**: [**********@gmail.com](mailto:*************@gmail.com)
+- **Email**: [**********@gmail.com](####)
 - **Phone**: *******************
 - **Location**: *****, **, **- ****
-- **LinkedIn**: [LinkedIn](https://www.linkedin.com/in/prashantvi/)
+- **LinkedIn**: [LinkedIn](#############)
 ---
 
 ## Education
